@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clock & Timer</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="container">
+        <div class="mode-selector">
+            <button class="mode-btn active" data-mode="clock">Clock</button>
+            <button class="mode-btn" data-mode="stopwatch">Stopwatch</button>
+            <button class="mode-btn" data-mode="timer">Timer</button>
+        </div>
+
+        <div class="display">
+            <div class="date" id="date">Monday, January 1, 2023</div>
+            <div class="time" id="time">00:00:00</div>
+
+            <div class="timer-input" id="timer-input">
+                <div class="input-group">
+                    <span class="input-label">Hours</span>
+                    <input type="number" class="time-input" id="hours" min="0" max="99" value="0">
+                </div>
+                <div class="input-group">
+                    <span class="input-label">Minutes</span>
+                    <input type="number" class="time-input" id="minutes" min="0" max="59" value="0">
+                </div>
+                <div class="input-group">
+                    <span class="input-label">Seconds</span>
+                    <input type="number" class="time-input" id="seconds" min="0" max="59" value="0">
+                </div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="btn start hidden" id="start-btn">Start</button>
+            <button class="btn stop hidden" id="stop-btn">Stop</button>
+            <button class="btn reset hidden" id="reset-btn">Reset</button>
+            <button class="btn lap hidden" id="lap-btn">Lap</button>
+            <button class="btn set hidden" id="set-btn">Set Timer</button>
+        </div>
+
+        <div class="laps hidden" id="laps-container"></div>
+    </div>
+
+    <script src="script.js">
+
+    </script>
+</body>
+
+</html>
